@@ -1,0 +1,6 @@
+{
+  "HOOF2026": { "Coins": 150, "Label": "+$150 Derby Cash!", "Active": true },
+  "TROLL": { "Coins": 100, "Label": "+$100 Troll Bonus!", "Active": true },
+  "DERBY": { "Coins": 120, "Label": "+$120 Festival Gift!", "Active": true },
+  "FREECRATE": { "FreeCrate": true, "Label": "1x Free Mystery Crate!", "Active": true }
+}
